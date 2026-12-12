@@ -1,0 +1,24 @@
+package src.task_1;
+
+
+public class Storage<T> {
+    private final T value;
+    private final T alternative;
+
+    
+    public Storage(T value, T alternative) {
+        this.value = value;
+        this.alternative = alternative;
+    }
+
+    
+    public T getValue() {
+        return (value == null) ? alternative : value;
+    }
+
+    
+    public String toString() {
+        return "Storage{value=" + value + ", alternative=" + alternative + "}";
+    }
+}
+
